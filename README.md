@@ -2,7 +2,7 @@
 
 # Mohamed Elashry
 
-**Student developer building tools across AI, programming languages, and geospatial software.**
+Student developer focused on AI-assisted software, programming languages, and practical tools.
 
 <a href="https://linkedin.com/in/melashry"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> 
 <a href="https://devpost.com/mfelashryy"><img src="https://img.shields.io/badge/Devpost-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost"></a> 
@@ -12,38 +12,20 @@
 
 </div>
 
-## Featured work
+## Current focus
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/mfelashry/waterflow"><img src="https://img.youtube.com/vi/vpNviO1JtU4/maxresdefault.jpg" alt="Water Flow demo" width="100%"></a>
+### Nen
 
-### 🌊 Water Flow
-An interactive hydrology explorer for tracing water movement and exploring terrain, satellite imagery, and flood context.
+An experimental general-purpose programming language designed for AI-assisted development.
 
-[Live demo](https://waterflow-teal.vercel.app/) · [Source](https://github.com/mfelashry/waterflow) · [Devpost](https://devpost.com/software/waterflow-41mrqd)
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/mfelashry/Metadex"><img src="https://raw.githubusercontent.com/mfelashry/Metadex/main/docs/preview.png" alt="Metadex project preview" width="100%"></a>
+I’m developing the language, compiler toolchain, and a path toward self-hosting, with a focus on keeping code clear and practical.
 
-### 🔎 Metadex
-An image investigation toolkit that reads metadata and encoded notes, then turns findings into a clear report.
+<img src="https://img.shields.io/badge/Nen-Language%20%26%20Compiler-6C63FF?style=flat-square" alt="Nen language and compiler project">
 
-[Source](https://github.com/mfelashry/Metadex)
-</td>
-</tr>
-</table>
+## Interests
 
-## In progress
-
-- **Nen** — an experimental programming language and compiler project for AI-assisted development.
-- **Halo** — a macOS assistant project focused on understanding and operating apps.
-
-## What I’m exploring
-
-AI developer tools · programming languages · cybersecurity · cloud infrastructure
+AI developer tools · programming languages · systems software · cybersecurity
 
 ---
 
-<sub>Open to building useful things with good people.</sub>
+<sub>Building, learning, and sharing along the way.</sub>
