@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title desc">
+  <title id="title">Nen mark</title>
+  <desc id="desc">A geometric letter N surrounded by a slowly orbiting accent point.</desc>
+  <defs>
+    <linearGradient id="ink" x1="30" y1="110" x2="112" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C83FF"/>
+      <stop offset="1" stop-color="#56D6C9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="72" cy="72" r="53" fill="none" stroke="url(#ink)" stroke-opacity=".18" stroke-width="1"/>
+  <circle cx="72" cy="72" r="47" fill="none" stroke="url(#ink)" stroke-opacity=".3" stroke-width="1" stroke-dasharray="2 9">
+    <animate attributeName="stroke-dashoffset" from="0" to="44" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 72 72" to="360 72 72" dur="18s" repeatCount="indefinite"/>
+    <circle cx="72" cy="19" r="3.5" fill="#56D6C9"/>
+  </g>
+  <path d="M45 99V45L99 99V45" fill="none" stroke="url(#ink)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M45 107H99" fill="none" stroke="url(#ink)" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
